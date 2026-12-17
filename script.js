@@ -6,7 +6,7 @@
   const config = window.SITE_CONFIG || {};
   const defaultWhatsAppNumber = "8801572939017";
   const defaultWhatsAppMessage =
-    "Hi Iftekhar, I run a UK plumbing business and would like to hear the AI receptionist demo.";
+    "Hi Iftekhar, I run a [trade] business in [service area]. One call scenario I'd like to test: [describe the call].";
 
   const whatsappNumber = String(config.whatsappNumber || defaultWhatsAppNumber).replace(/\D/g, "");
 
@@ -14,6 +14,30 @@
     const message = link.dataset.whatsappMessage || config.whatsappMessage || defaultWhatsAppMessage;
     link.href = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
   });
+
+  const pilotStatus = String(config.pilotStatus || "open").toLowerCase() === "taken" ? "taken" : "open";
+
+  document.querySelectorAll("[data-pilot-status]").forEach(function (node) {
+    node.dataset.pilotStatus = pilotStatus;
+  });
+
+  if (pilotStatus === "taken") {
+    document.querySelectorAll("[data-pilot-status-text]").forEach(function (node) {
+      node.textContent = "Status: Founding pilot place taken — waiting list open";
+    });
+
+    document.querySelectorAll("[data-pilot-cta-label]").forEach(function (node) {
+      node.textContent = "Ask about the waiting list";
+    });
+
+    document.querySelectorAll("[data-pilot-chip]").forEach(function (node) {
+      node.textContent = "Waiting list";
+    });
+
+    document.querySelectorAll("[data-pilot-status-note]").forEach(function (node) {
+      node.textContent = "Founding pilot place taken. Further firms join a waiting list.";
+    });
+  }
 
   if (config.email) {
     document.querySelectorAll("[data-email-row]").forEach(function (row) {
@@ -143,6 +167,36 @@
       playButton.classList.remove("is-hidden");
     });
   }
+
+  document.querySelectorAll("[data-seek]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      if (!video) return;
+      const seconds = Number(button.dataset.seek);
+      if (!Number.isFinite(seconds)) return;
+
+      const startPlayback = function () {
+        try {
+          video.currentTime = seconds;
+        } catch (error) {
+          // If seeking is unavailable, playback still starts from the current position.
+        }
+        if (playButton) playButton.classList.add("is-hidden");
+        const playRequest = video.play();
+        if (playRequest && typeof playRequest.catch === "function") {
+          playRequest.catch(function () {
+            if (playButton) playButton.classList.remove("is-hidden");
+          });
+        }
+      };
+
+      if (video.readyState >= 1) {
+        startPlayback();
+      } else {
+        video.addEventListener("loadedmetadata", startPlayback, { once: true });
+        video.load();
+      }
+    });
+  });
 
   const emailModal = document.querySelector("[data-email-modal]");
   const emailDialog = document.querySelector("[data-email-dialog]");
@@ -294,16 +348,4 @@
     }
   }
 
-  document.querySelectorAll("[data-event]").forEach(function (element) {
-    element.addEventListener("click", function () {
-      const eventName = element.dataset.event;
-      const detail = { event: "site_conversion", action: eventName };
-
-      window.dispatchEvent(new CustomEvent("site:conversion", { detail: detail }));
-
-      if (Array.isArray(window.dataLayer)) {
-        window.dataLayer.push(detail);
-      }
-    });
-  });
 })();

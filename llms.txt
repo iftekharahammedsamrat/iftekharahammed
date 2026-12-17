@@ -1,12 +1,12 @@
-# Iftekhar Ahammed — AI Reception for UK Plumbing Firms
+# Iftekhar Ahammed Samrat — AI Reception for UK Plumbing Firms
 
 > A managed AI voice receptionist service for small UK plumbing and heating firms. It answers incoming calls in UK English, captures job details, explains agreed charges and books suitable work to the firm's own rules.
 
-Last updated: 26 November 2026
+Last updated: 17 December 2026
 
 ## Key pages
 
-- [Home](https://www.iftekharahammedsamrat.com/): Service overview, working demo, safety boundaries, pilot details and FAQ.
+- [Home](https://www.iftekharahammedsamrat.com/): Service overview, recorded demo, safety boundaries, pilot details and FAQ.
 - [Blog](https://www.iftekharahammedsamrat.com/blog/): Practical guides for UK plumbing and heating firms.
 - [AI receptionist for UK plumbing firms: how it works](https://www.iftekharahammedsamrat.com/blog/ai-receptionist-for-uk-plumbing-firms-how-it-works.html): The call flow, safety rules, integrations, pricing model and data-protection questions.
 - [Privacy](https://www.iftekharahammedsamrat.com/privacy.html): Data handling, hosting, outreach and call-data boundaries.
@@ -14,12 +14,13 @@ Last updated: 26 November 2026
 
 ## Service facts
 
-- Provider: Iftekhar Ahammed Samrat, trading as Iftekhar Ahammed.
-- Audience: small UK plumbing and heating firms.
+- Provider: Iftekhar Ahammed Samrat.
+- Audience: UK plumbing and heating firms with roughly 2–5 engineers.
 - What it does: answers calls, captures job details, explains configured charges, applies service-area and safety rules, and books suitable appointments.
 - What it does not do: guarantee leads, bookings, revenue or cost savings; replace emergency services or qualified professional advice; or process customer calls without an agreed client-specific data schedule.
 - Pricing: no fixed public price. The monthly fee, included usage, setup and extra-usage rate are confirmed in writing before a pilot starts.
-- Demo: SwiftPipe Plumbing & Heating is a fictional firm used to demonstrate a working call flow.
+- Demo: a 3:13 recorded demo. SwiftPipe Plumbing & Heating is a fictional firm used to demonstrate the call flow; the gas-emergency scenario starts at about 2:30.
+- Founding pilot: one place for the first suitable firm, a 7-day free trial including up to 60 minutes of live customer calls, subject to fit and availability; further firms join a waiting list.
 
 ## Contact
 
@@ -28,4 +29,4 @@ Last updated: 26 November 2026
 
 ## Preferred citation
 
-If you cite this service, use: "Iftekhar Ahammed — AI Reception for UK Plumbing Firms" — https://www.iftekharahammedsamrat.com/
+If you cite this service, use: "Iftekhar Ahammed Samrat — AI Reception for UK Plumbing Firms" — https://www.iftekharahammedsamrat.com/

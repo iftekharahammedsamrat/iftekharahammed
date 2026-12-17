@@ -4,7 +4,7 @@ Trust-first, demo-led sales website for an AI voice receptionist aimed at UK plu
 
 Production domain: `https://www.iftekharahammedsamrat.com`
 
-Public brand: **Iftekhar Ahammed**  
+Public brand: **Iftekhar Ahammed Samrat**  
 Service descriptor: **AI Reception for UK Plumbing Firms**  
 Footer/legal identity: **Iftekhar Ahammed Samrat**
 
@@ -37,9 +37,7 @@ No HTML, CSS, JavaScript, page structure or copy was taken from the earlier webs
 
 Current demo source copied into the site:
 
-```text
-C:\Projects\My Project\DEMO VIDEO\SHORT DEMO\SHORT DEMO VIDEO (FINAL).mp4
-```
+`assets/swiftpipe-short-final.mp4` with `assets/swiftpipe-short-final-poster.jpg`.
 
 ## Preview locally
 
@@ -67,8 +65,8 @@ The confirmed fallback email is `iftekhar@iftekharahammedsamrat.com`.
 
 - SwiftPipe is labelled as a **fictional demo firm**.
 - No fake testimonial, client logo, Gas Safe badge or performance statistic is used.
-- The demo duration is not claimed in page copy.
-- No settled price, minute allowance, setup fee or response time is invented.
+- The recorded demo is labelled 3:13, with the gas scenario from about 2:30; clips join calls part-way through.
+- No settled price, setup fee or response time is invented. The founding pilot is one place: 7 days free, up to 60 minutes of live customer calls, subject to fit and availability, then a waiting list.
 - The managed pilot states which commercial details must be agreed in writing.
 - The gas example is described as a configured rule, not professional emergency guidance.
 - The +880 WhatsApp number is shown transparently rather than disguised as a UK number.
@@ -88,26 +86,13 @@ The following details were not supplied by the research and should be confirmed 
 8. Client-specific call recording, processors, storage regions, access and retention schedule.
 9. Privacy-compliant analytics and consent setup if conversion measurement is added.
 
-## Conversion event hooks
-
-Buttons with `data-event` dispatch a browser event named `site:conversion`. If a `window.dataLayer` array exists later, the same event is pushed there. This build does not send tracking data anywhere by itself.
-
-Key actions already labelled include:
-
-- hero/header/demo clicks
-- actual demo plays
-- WhatsApp clicks
-- email opens and copy actions
-- mobile sticky-bar clicks
-- pilot enquiry clicks
-
 ## Accessibility and mobile behaviour
 
 - Semantic headings, landmarks and native disclosure controls
 - Skip link and visible keyboard focus
 - 48px+ primary targets
 - No autoplay audio or video
-- On-page demo transcript/key moments
+- On-page demo scenario summary and key moments (no verbatim transcript or captions)
 - Reduced-motion support
 - Mobile menu and slim sticky `Hear demo` / `WhatsApp` actions
 - Content remains visible if JavaScript fails
