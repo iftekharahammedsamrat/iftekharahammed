@@ -198,6 +198,47 @@
     });
   });
 
+  // Pages other than the homepage (blog, privacy, terms) have email links
+  // but no popup markup, so a plain mailto click appears to do nothing when
+  // the visitor has no default email app. Build the same popup there.
+  if (!document.querySelector("[data-email-modal]") && document.querySelector("[data-email-popup]")) {
+    const emailAddress = config.email || "iftekhar@iftekharahammedsamrat.com";
+    const modal = document.createElement("div");
+    modal.className = "email-modal";
+    modal.id = "email-modal";
+    modal.setAttribute("data-email-modal", "");
+    modal.hidden = true;
+    modal.innerHTML =
+      '<div class="email-modal-backdrop" data-email-close aria-hidden="true"></div>' +
+      '<section class="email-dialog" role="dialog" aria-modal="true" aria-labelledby="email-dialog-title" aria-describedby="email-dialog-description" tabindex="-1" data-email-dialog>' +
+      '<button class="email-dialog-close" type="button" data-email-close aria-label="Close email popup">' +
+      '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg>' +
+      "</button>" +
+      '<span class="email-dialog-icon" aria-hidden="true">' +
+      '<svg viewBox="0 0 24 24"><path d="M3.5 6.5h17v12h-17v-12Z" /><path d="m4 7 8 6 8-6" /></svg>' +
+      "</span>" +
+      '<p class="eyebrow">Email Iftekhar</p>' +
+      '<h2 id="email-dialog-title">Copy the email address</h2>' +
+      '<p id="email-dialog-description">Use the copy button, or open your default email application.</p>' +
+      '<div class="email-copy-box">' +
+      "<span data-email-value></span>" +
+      '<button class="email-copy-button" type="button" data-copy-email>' +
+      '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="2" /><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></svg>' +
+      "<span data-copy-label>Copy email</span>" +
+      "</button>" +
+      "</div>" +
+      '<p class="email-copy-status" aria-live="polite" data-copy-status></p>' +
+      '<a class="button button--teal button--full" href="mailto:' + emailAddress + '" data-email-mailto>' +
+      "Open email app" +
+      '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>' +
+      "</a>" +
+      "</section>";
+    document.body.appendChild(modal);
+
+    const valueNode = modal.querySelector("[data-email-value]");
+    if (valueNode) valueNode.textContent = emailAddress;
+  }
+
   const emailModal = document.querySelector("[data-email-modal]");
   const emailDialog = document.querySelector("[data-email-dialog]");
   const emailTriggers = Array.from(document.querySelectorAll("[data-email-popup]"));
