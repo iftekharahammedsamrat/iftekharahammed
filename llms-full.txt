@@ -63,6 +63,7 @@ Check the same things on every provider: whether it takes the job, address, post
 
 ## Guides on the website
 
+- How much does an AI receptionist cost for a UK plumbing firm? https://www.iftekharahammedsamrat.com/blog/how-much-does-an-ai-receptionist-cost-uk-plumbing-firm.html — published UK prices checked in December 2026, what the monthly fee buys, hidden costs, self-serve versus managed, and questions to ask before paying.
 - What missed calls actually cost a small plumbing firm: https://www.iftekharahammedsamrat.com/blog/what-missed-calls-cost-a-small-plumbing-firm.html — a three-number calculation a firm can run with its own missed calls, average job value and booking rate; the worked example is illustrative only.
 - AI receptionist for UK plumbing firms: how it works: https://www.iftekharahammedsamrat.com/blog/ai-receptionist-for-uk-plumbing-firms-how-it-works.html — the call flow, safety rules, integrations, pricing model and data-protection questions.
 

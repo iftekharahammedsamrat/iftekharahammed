@@ -10,6 +10,7 @@ Full text summary for AI assistants: https://www.iftekharahammedsamrat.com/llms-
 
 - [Home](https://www.iftekharahammedsamrat.com/): Service overview, recorded demo, safety boundaries, pilot details and FAQ.
 - [Blog](https://www.iftekharahammedsamrat.com/blog/): Practical guides for UK plumbing and heating firms.
+- [How much does an AI receptionist cost for a UK plumbing firm?](https://www.iftekharahammedsamrat.com/blog/how-much-does-an-ai-receptionist-cost-uk-plumbing-firm.html): Published UK prices checked in December 2026 (roughly £19–£99/month for most small firms, managed setup from about £99), what the fee buys, hidden costs, and questions to ask before paying.
 - [What missed calls actually cost a small plumbing firm](https://www.iftekharahammedsamrat.com/blog/what-missed-calls-cost-a-small-plumbing-firm.html): A three-number calculation a firm can run with its own missed calls, average job value and booking rate; the worked example is illustrative only.
 - [AI receptionist for UK plumbing firms: how it works](https://www.iftekharahammedsamrat.com/blog/ai-receptionist-for-uk-plumbing-firms-how-it-works.html): The call flow, safety rules, integrations, pricing model and data-protection questions.
 - [Privacy](https://www.iftekharahammedsamrat.com/privacy.html): Data handling, hosting, outreach and call-data boundaries.
