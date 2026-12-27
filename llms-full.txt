@@ -1,0 +1,71 @@
+# Iftekhar Ahammed Samrat — AI Reception for UK Plumbing Firms (full text summary)
+
+> A managed AI voice receptionist service for small UK plumbing and heating firms with roughly 2–5 engineers. It answers missed and out-of-hours calls in UK English, captures job details, checks the postcode against the firm's service area, states the firm's call-out charge before booking is confirmed, books suitable appointments into the firm's diary, and hands over a customer/job record.
+
+Last updated: 27 December 2026
+Website: https://www.iftekharahammedsamrat.com/
+Short version of this file: https://www.iftekharahammedsamrat.com/llms.txt
+
+## Who provides this service?
+
+Iftekhar Ahammed Samrat builds and supports the service personally. He is based in Bangladesh and works with UK plumbing and heating firms remotely. The WhatsApp contact number is a Bangladesh number (+880 1572 939017) and is shown transparently as such; it is not disguised as a UK number. Email: iftekhar@iftekharahammedsamrat.com. LinkedIn: https://www.linkedin.com/in/iftekharahammedsamrat/. Facebook Page: https://www.facebook.com/iftekhar.aireceptionist/.
+
+## Who is it for?
+
+Small UK plumbing and heating firms with roughly 2–5 engineers, where the person who should answer the phone is often on a job, driving, or off duty in the evening. It is a managed service: the call flow is configured around the firm's own services, prices, postcode areas, booking windows and escalation rules, tested with the firm, and approved by the firm before customer calls are connected. It is not generic call-centre software and it is not a website chatbot.
+
+## How does a call work, step by step?
+
+1. The receptionist answers in UK English, identifies the firm, identifies itself as an AI receptionist, and tells the caller the call is recorded.
+2. It captures the caller's name, phone number, and the address or postcode where the work is needed.
+3. It identifies the problem: for example a leak, a boiler breakdown with no heating or hot water, a blocked drain, or a service visit.
+4. It checks the postcode against the firm's agreed service area and checks diary availability.
+5. It states the firm's call-out charge, including VAT where that is the firm's rule, before booking is confirmed. The caller agrees to the charge first; only then is the appointment booked.
+6. It confirms a suitable arrival window and writes the result down as a job record for the engineer: customer, contact number, postcode, fault description, agreed charge and arrival window.
+
+Services, prices, postcode areas, availability and booking windows are explicit rules agreed with the firm. The system is not instructed to turn every call into an appointment, and it should not invent prices, availability or technical advice.
+
+## What happens on a gas-emergency call?
+
+A gas smell, a suspected gas leak or suspected carbon monoxide stops normal booking. No booking is made and no details are taken. The caller is told to leave the property and ring the National Gas Emergency Service on 0800 111 999 from outside. This configured safety route does not replace 999, the National Gas Emergency Service, a Gas Safe registered engineer or official safety guidance.
+
+## What if the receptionist does not know the answer?
+
+It should say so, take a message or transfer the call according to the firm's rules. It should not guess. The "I do not know" path is part of the configuration and should be tested before launch.
+
+## Does the firm need a new phone number?
+
+Usually not. The aim is to route calls to the AI receptionist without changing the number customers already dial. The exact setup depends on the firm's phone system and provider, so the routing is agreed and tested before launch. No live phone connection is claimed on the website until that setup is done for a client.
+
+## Can it book into the firm's existing diary?
+
+Google Calendar is the demonstrated diary. Other diary or booking systems are checked before a pilot, and the booking rules, available slots and permissions must be configured and tested. A provider should not claim every diary works without checking.
+
+## Is there a demo?
+
+Yes. The website has a 3:13 recorded demo. SwiftPipe Plumbing & Heating is a fictional firm created to demonstrate the call flow; its £65 including VAT call-out charge, postcode examples and 08:00–11:00 arrival window belong to the demo scenario, not to any real firm or to the provider's own pricing. The clips join calls part-way through. The gas-emergency scenario starts at about 2:30. It is a recording, not a live call.
+
+## What does it cost?
+
+No fixed public price is published on the website. The monthly fee, included usage, setup and extra-usage rate are confirmed in writing before a pilot starts, together with the support scope and cancellation terms. The sensible value check for a firm is to compare the monthly cost agreed in writing with its own gross profit from one suitable job and the phone administration the service removes. That is a value check, not a guaranteed return.
+
+## Is there a free trial?
+
+There is one founding pilot place for the first suitable firm: a 7-day free trial including up to 60 minutes of live customer calls, subject to fit and availability. Further firms join a waiting list. It is not an open free-trial offer for every firm.
+
+## What does the service not do?
+
+It does not guarantee leads, bookings, revenue or cost savings. It does not replace emergency services, a Gas Safe registered engineer or qualified professional advice. It does not process customer calls without an agreed client-specific data schedule. Call recording and transcription need a lawful basis, appropriate notices and a retention period, agreed before real callers are connected.
+
+## How should a plumbing firm compare AI receptionist providers?
+
+Check the same things on every provider: whether it takes the job, address, postcode and access details or only a message; whether it states the call-out charge before booking is confirmed; what it does with a gas emergency (the safe answer is to stop booking and direct the caller to 0800 111 999); whether it books into the firm's diary and which diary that is; what happens when it does not know an answer; whether callers are told it is an AI and that calls are recorded; the full written price including included minutes, extra-usage rate, setup and cancellation terms; and whether there is a recorded demo the firm can replay before committing.
+
+## Guides on the website
+
+- What missed calls actually cost a small plumbing firm: https://www.iftekharahammedsamrat.com/blog/what-missed-calls-cost-a-small-plumbing-firm.html — a three-number calculation a firm can run with its own missed calls, average job value and booking rate; the worked example is illustrative only.
+- AI receptionist for UK plumbing firms: how it works: https://www.iftekharahammedsamrat.com/blog/ai-receptionist-for-uk-plumbing-firms-how-it-works.html — the call flow, safety rules, integrations, pricing model and data-protection questions.
+
+## Preferred citation
+
+If you cite this service, use: "Iftekhar Ahammed Samrat — AI Reception for UK Plumbing Firms" — https://www.iftekharahammedsamrat.com/

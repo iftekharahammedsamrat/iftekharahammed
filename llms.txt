@@ -2,7 +2,9 @@
 
 > A managed AI voice receptionist service for small UK plumbing and heating firms. It answers incoming calls in UK English, captures job details, explains agreed charges and books suitable work to the firm's own rules.
 
-Last updated: 25 December 2026
+Last updated: 27 December 2026
+
+Full text summary for AI assistants: https://www.iftekharahammedsamrat.com/llms-full.txt
 
 ## Key pages
 
