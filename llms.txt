@@ -2,7 +2,7 @@
 
 > A managed AI voice receptionist service for small UK plumbing and heating firms. It answers incoming calls in UK English, captures job details, explains agreed charges and books suitable work to the firm's own rules.
 
-Last updated: 27 December 2026
+Last updated: 28 December 2026
 
 Full text summary for AI assistants: https://www.iftekharahammedsamrat.com/llms-full.txt
 
@@ -10,6 +10,11 @@ Full text summary for AI assistants: https://www.iftekharahammedsamrat.com/llms-
 
 - [Home](https://www.iftekharahammedsamrat.com/): Service overview, recorded demo, safety boundaries, pilot details and FAQ.
 - [Blog](https://www.iftekharahammedsamrat.com/blog/): Practical guides for UK plumbing and heating firms.
+- [AI receptionist vs voicemail vs answering service: which catches the job?](https://www.iftekharahammedsamrat.com/blog/ai-receptionist-vs-voicemail-answering-service-uk-plumbers.html): Voicemail catches a recording, an answering service catches a message, and a configured AI receptionist catches the job itself. Which one your firm actually needs.
+- [What happens when a customer rings your plumbing firm out of hours?](https://www.iftekharahammedsamrat.com/blog/out-of-hours-calls-plumbing-firm-what-happens.html): Evenings and weekends are when new customers decide between you and the next firm. What they need, what voicemail loses, and how the call should be handled.
+- [How does an AI receptionist book jobs into your diary without double-booking?](https://www.iftekharahammedsamrat.com/blog/how-ai-receptionist-books-jobs-into-your-diary.html): Released booking windows, availability checked at confirmation, charge agreed first, and a complete job sheet: the four controls behind safe diary booking.
+- [Do customers mind talking to an AI receptionist?](https://www.iftekharahammedsamrat.com/blog/do-customers-mind-talking-to-an-ai-receptionist.html): Some do, and they should reach a person. Most judge by whether the call worked. Disclosure and an easy exit decide how customers react.
+- [Choosing an AI answering service for plumbers: a practical checklist](https://www.iftekharahammedsamrat.com/blog/choosing-ai-answering-service-for-plumbers-checklist.html): Five tests to run as a customer — gas safety first — then the full written price and data terms to check before paying anyone.
 - [How much does an AI receptionist cost for a UK plumbing firm?](https://www.iftekharahammedsamrat.com/blog/how-much-does-an-ai-receptionist-cost-uk-plumbing-firm.html): Published UK prices checked in December 2026 (roughly £19–£99/month for most small firms, managed setup from about £99), what the fee buys, hidden costs, and questions to ask before paying.
 - [What missed calls actually cost a small plumbing firm](https://www.iftekharahammedsamrat.com/blog/what-missed-calls-cost-a-small-plumbing-firm.html): A three-number calculation a firm can run with its own missed calls, average job value and booking rate; the worked example is illustrative only.
 - [AI receptionist for UK plumbing firms: how it works](https://www.iftekharahammedsamrat.com/blog/ai-receptionist-for-uk-plumbing-firms-how-it-works.html): The call flow, safety rules, integrations, pricing model and data-protection questions.
