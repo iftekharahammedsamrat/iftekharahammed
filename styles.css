@@ -2568,8 +2568,8 @@ p {
   color: rgba(255, 255, 255, 0.6);
 }
 .lead-form-note a { color: inherit; text-decoration: underline; }
-.lead-form-status { margin-top: 0.9rem; font-weight: 600; }
-.lead-form-status:empty { margin-top: 0; }
+.lead-form .lead-form-status { margin-top: 1.4rem; font-weight: 600; line-height: 1.55; }
+.lead-form .lead-form-status:empty { margin-top: 0; }
 .lead-form-status.is-ok { color: #8fe3c0; }
 .lead-form-status.is-error { color: #ffb4a2; }
 @media (max-width: 900px) {
