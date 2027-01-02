@@ -389,4 +389,49 @@
     }
   }
 
+
+  const leadForm = document.querySelector("[data-lead-form]");
+  if (leadForm) {
+    const status = leadForm.querySelector("[data-lead-status]");
+    const submitBtn = leadForm.querySelector("[data-lead-submit]");
+    leadForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const data = Object.fromEntries(new FormData(leadForm).entries());
+      if (!String(data.name || "").trim()) {
+        status.textContent = "Please add your name so I know who I am replying to.";
+        status.className = "lead-form-status is-error";
+        return;
+      }
+      if (!String(data.email || "").trim() && !String(data.phone || "").trim()) {
+        status.textContent = "Please add an email address or a phone number so I can reply.";
+        status.className = "lead-form-status is-error";
+        return;
+      }
+      submitBtn.disabled = true;
+      status.textContent = "Sending...";
+      status.className = "lead-form-status";
+      fetch("https://voiceagent.iftekharahammedsamrat.com/webhook/websiteLead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      })
+        .then(function (res) { return res.json(); })
+        .then(function (out) {
+          if (out && out.ok) {
+            leadForm.reset();
+            status.textContent = "Thank you. Your details are with me and I will reply within one working day, InshaAllah.";
+            status.className = "lead-form-status is-ok";
+          } else {
+            status.textContent = "Something was not right with those details. Please check them, or message me on WhatsApp instead.";
+            status.className = "lead-form-status is-error";
+          }
+        })
+        .catch(function () {
+          status.textContent = "That did not send. Please try again, or message me on WhatsApp instead.";
+          status.className = "lead-form-status is-error";
+        })
+        .finally(function () { submitBtn.disabled = false; });
+    });
+  }
+
 })();

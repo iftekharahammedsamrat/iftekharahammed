@@ -1123,7 +1123,7 @@
           <div>
             <p class="eyebrow eyebrow--dark">A low-risk first step</p>
             <h2 id="final-cta-heading">Want to hear it answer as your firm?</h2>
-            <p>Send your trade, service area and one call scenario. You will not be asked to fill in a long form first.</p>
+            <p>Message me on WhatsApp, or leave your details in the short form below and I will reply within one working day.</p>
           </div>
           <div class="final-cta-actions">
             <a
@@ -1143,6 +1143,39 @@
               Replay the recorded demo
             </a>
           </div>
+
+          <form class="lead-form" data-lead-form novalidate>
+            <div class="lead-form-grid">
+              <label>Your name
+                <input type="text" name="name" autocomplete="name" maxlength="120" required />
+              </label>
+              <label>Firm name
+                <input type="text" name="firm" autocomplete="organization" maxlength="160" />
+              </label>
+              <label>Email
+                <input type="email" name="email" autocomplete="email" maxlength="160" placeholder="you@yourfirm.co.uk" />
+              </label>
+              <label>Phone
+                <input type="tel" name="phone" autocomplete="tel" maxlength="40" placeholder="07..." />
+              </label>
+              <label>Town / area you cover
+                <input type="text" name="area" maxlength="120" />
+              </label>
+              <label>Anything I should know? <span class="lead-form-optional">(optional)</span>
+                <input type="text" name="message" maxlength="2000" placeholder="e.g. We miss evening calls" />
+              </label>
+            </div>
+            <div class="lead-form-honeypot" aria-hidden="true">
+              <label>Company website
+                <input type="text" name="company_website" tabindex="-1" autocomplete="off" />
+              </label>
+            </div>
+            <div class="lead-form-foot">
+              <button class="button button--lime" type="submit" data-lead-submit>Ask about the founding pilot</button>
+              <p class="lead-form-note">Your details are used only to reply to you. No spam, no mailing list. See the <a href="privacy.html">privacy notice</a>.</p>
+            </div>
+            <p class="lead-form-status" data-lead-status role="status" aria-live="polite"></p>
+          </form>
         </div>
       </section>
     </main>
