@@ -27,7 +27,7 @@ Full text summary for AI assistants: https://www.iftekharahammedsamrat.com/llms-
 - Audience: UK plumbing and heating firms with roughly 2–5 engineers.
 - What it does: answers calls, captures job details, explains configured charges, applies service-area and safety rules, and books suitable appointments.
 - What it does not do: guarantee leads, bookings, revenue or cost savings; replace emergency services or qualified professional advice; or process customer calls without an agreed client-specific data schedule.
-- Pricing: no fixed public price. The monthly fee, included usage, setup and extra-usage rate are confirmed in writing before a pilot starts.
+- Pricing: £149/month including 150 minutes, extra minutes 25p, no setup fee for the founding firm, monthly rolling, cancel any time. Support UK Mon–Fri 9–5.
 - Demo: a 3:13 recorded demo. SwiftPipe Plumbing & Heating is a fictional firm used to demonstrate the call flow; the gas-emergency scenario starts at about 2:30.
 - Founding pilot: one place for the first suitable firm, a 7-day free trial including up to 60 minutes of live customer calls, subject to fit and availability; further firms join a waiting list.
 
