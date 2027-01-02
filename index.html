@@ -482,6 +482,30 @@
               </a>.
             </p>
           </aside>
+
+          <div class="missed-calc" data-missed-calc data-reveal>
+            <div class="missed-calc-copy">
+              <p class="eyebrow eyebrow--dark">Do your own maths</p>
+              <h3>What could missed calls be costing your firm?</h3>
+              <p>
+                Put in your own numbers. This assumes only one in three missed callers would have
+                become a job, and it is an estimate for comparison, not a promise of recovered work.
+              </p>
+            </div>
+            <div class="missed-calc-fields">
+              <label>Calls you miss in a typical week
+                <input type="number" min="0" max="200" step="1" value="6" data-calc-missed />
+              </label>
+              <label>Average value of one job (£)
+                <input type="number" min="0" max="10000" step="10" value="180" data-calc-value />
+              </label>
+            </div>
+            <div class="missed-calc-result" aria-live="polite">
+              <span>Work that could be going elsewhere</span>
+              <strong data-calc-result>£1,560 a month</strong>
+              <p data-calc-note>That is about ten times the £149 founding rate.</p>
+            </div>
+          </div>
         </div>
       </section>
 

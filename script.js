@@ -434,4 +434,30 @@
     });
   }
 
+
+  const missedCalc = document.querySelector("[data-missed-calc]");
+  if (missedCalc) {
+    const missedInput = missedCalc.querySelector("[data-calc-missed]");
+    const valueInput = missedCalc.querySelector("[data-calc-value]");
+    const resultEl = missedCalc.querySelector("[data-calc-result]");
+    const noteEl = missedCalc.querySelector("[data-calc-note]");
+    function updateCalc() {
+      const missed = Math.max(0, Number(missedInput.value) || 0);
+      const value = Math.max(0, Number(valueInput.value) || 0);
+      const monthly = missed * (52 / 12) * (1 / 3) * value;
+      resultEl.textContent = "£" + Math.round(monthly).toLocaleString("en-GB") + " a month";
+      if (monthly >= 149) {
+        const times = monthly / 149;
+        noteEl.textContent = "That is about " + (times >= 2 ? Math.round(times) + " times" : "the same as") + " the £149 founding rate.";
+      } else if (monthly > 0) {
+        noteEl.textContent = "Less than the £149 founding rate on these numbers. The pilot is free, so you can test it first.";
+      } else {
+        noteEl.textContent = "Add your numbers to see the estimate.";
+      }
+    }
+    missedInput.addEventListener("input", updateCalc);
+    valueInput.addEventListener("input", updateCalc);
+    updateCalc();
+  }
+
 })();
